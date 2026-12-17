@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">AI Creator Studio</string>
+    <string name="studio_tagline">Pro AI Video Suite</string>
+    <string name="action_new_project">New Project</string>
+    <string name="action_import_video">Import Video</string>
+    <string name="action_export">Export MP4</string>
+    <string name="empty_projects_title">No Studio Projects Yet</string>
+    <string name="empty_projects_subtitle">Import a video from your gallery or file manager to start editing, relighting, grading, and captioning.</string>
+    <string name="error_no_project_selected">Select or import a project first.</string>
+    <string name="error_export_failed">Export failed. Check available storage and codec settings.</string>
+</resources>

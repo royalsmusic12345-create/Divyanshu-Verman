@@ -1,0 +1,6 @@
+{
+  "name": "AI Creator Studio",
+  "description": "Production AI video editor with Media3 playback and export, ML Kit subject segmentation, color grading, silence removal, captions, B-roll matching, and audio studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
